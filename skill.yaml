@@ -1,0 +1,5 @@
+name: "douyin_aigc_ops"
+title: "抖音 AIGC 运营"
+description: "触发词「帮我运营抖音」。AIGC 创作者的抖音运营一条链：定位到复盘，合规先行。"
+category: "Media and creativity"
+include_in_prompt: true
